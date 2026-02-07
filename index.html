@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Snow White Laundry Service - Professional laundry and dry-cleaning in Abuja, Nigeria. Fast pickup & delivery, expert stain removal, and impeccable service.">
+    <meta name="keywords" content="laundry service Abuja, dry cleaning Nigeria, pickup delivery laundry, professional laundry Abuja">
+    <meta name="author" content="Snow White Laundry Service">
+    
+    <title>Snow White Laundry Service - Professional Cleaning in Abuja</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fas fa-snowflake"></i>
+                <span>Snow White</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <button class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content animate-fade-in">
+                <h1 class="hero-title">Fresh. Clean.<br><span class="highlight">Snow-White Every Time.</span></h1>
+                <p class="hero-subtitle">Professional laundry and dry-cleaning service that fits your busy lifestyle</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('contact')">Book a Pickup</button>
+                    <button class="btn btn-secondary" onclick="openWhatsApp()">
+                        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image animate-slide-in">
+                <div class="hero-graphic">
+                    <i class="fas fa-shirt"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <p class="section-subtitle">Simple steps to get your clothes sparkling clean</p>
+            
+            <div class="steps-grid">
+                <div class="step-card animate-on-scroll">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>Pickup Request</h3>
+                    <p>Call us at <strong>08024955953</strong> or use our booking form to schedule a convenient pickup time</p>
+                </div>
+
+                <div class="step-card animate-on-scroll">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>We Collect</h3>
+                    <p>Our friendly team picks up your items from your home or office across Abuja</p>
+                </div>
+
+                <div class="step-card animate-on-scroll">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <h3>Professional Care</h3>
+                    <p>Your items are expertly washed, cleaned, and carefully pressed to perfection</p>
+                </div>
+
+                <div class="step-card animate-on-scroll">
+                    <div class="step-number">4</div>
+                    <div class="step-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Delivery</h3>
+                    <p>We deliver your fresh, clean clothes right to your doorstep on time</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Services Section -->
+    <section id="services" class="our-services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Comprehensive laundry solutions for everyone</p>
+
+            <div class="services-grid">
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h3>Washing & Dry Cleaning</h3>
+                    <p>Expert washing and dry-cleaning using premium detergents and equipment. Perfect for everyday clothes and delicate fabrics.</p>
+                </div>
+
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-iron"></i>
+                    </div>
+                    <h3>Ironing & Folding</h3>
+                    <p>Precision ironing and neat folding for that fresh-from-the-store look. All your clothes will look impeccable.</p>
+                </div>
+
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-spray-can"></i>
+                    </div>
+                    <h3>Stain Removal</h3>
+                    <p>Specialized stain removal treatments for coffee, wine, grease, and more. We work hard to restore your clothes.</p>
+                </div>
+
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-location-dot"></i>
+                    </div>
+                    <h3>Pickup & Delivery</h3>
+                    <p>Convenient pickup and delivery service throughout Abuja. We come to you, on your schedule.</p>
+                </div>
+
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Premium Care</h3>
+                    <p>Special handling for delicate items, formal wear, and designer clothes. Your precious garments are in expert hands.</p>
+                </div>
+
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Express Service</h3>
+                    <p>Need your clothes faster? Ask about our express cleaning service with quick turnaround times.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-us">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text animate-fade-in">
+                    <h2 class="section-title">About Us</h2>
+                    <p class="about-description">
+                        Snow White Laundry Service is your trusted partner for impeccable cleaning and careful garment care. We're committed to delivering excellence with every wash, iron, and fold.
+                    </p>
+
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Quality Assurance</h4>
+                                <p>Highest standards in cleaning with premium equipment and eco-friendly products</p>
+                            </div>
+                        </div>
+
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Hygiene & Safety</h4>
+                                <p>Strict hygiene protocols and careful handling of all garments to ensure your peace of mind</p>
+                            </div>
+                        </div>
+
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Reliability & Trust</h4>
+                                <p>On-time service, professional staff, and complete accountability for every item</p>
+                            </div>
+                        </div>
+
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Speed & Convenience</h4>
+                                <p>Fast turnaround times and flexible pickup/delivery schedules throughout Abuja</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-image animate-slide-in">
+                    <div class="about-graphic">
+                        <i class="fas fa-hands-sparkles"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Booking Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get in Touch & Book Your Pickup</h2>
+            <p class="section-subtitle">Easy ways to reach us</p>
+
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-container animate-fade-in">
+                    <h3>Booking Form</h3>
+                    <form id="bookingForm" class="booking-form">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="address">Delivery Address (Abuja) *</label>
+                            <textarea id="address" name="address" rows="2" required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="services">Services Needed *</label>
+                            <select id="services" name="services" required>
+                                <option value="">Select a service</option>
+                                <option value="washing">Washing & Dry Cleaning</option>
+                                <option value="ironing">Ironing & Folding</option>
+                                <option value="stain">Stain Removal</option>
+                                <option value="all">All Services</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="date">Preferred Pickup Date *</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="time">Preferred Pickup Time *</label>
+                            <input type="time" id="time" name="time" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Additional Notes</label>
+                            <textarea id="message" name="message" rows="3" placeholder="Special care instructions, stains, etc."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-submit">Book Pickup</button>
+                        <p class="form-notice">We'll confirm your booking via phone or WhatsApp</p>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info-container animate-fade-in">
+                    <h3>Contact Information</h3>
+                    
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p><a href="tel:+2348024955953">08024955953</a></p>
+                            <p class="small-text">7:00 AM - 7:00 PM, Mon - Sat</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <h4>WhatsApp Chat</h4>
+                            <p><a href="https://wa.me/2348024955953?text=Hi%20Snow%20White%20Laundry!%20I'd%20like%20to%20book%20a%20pickup." target="_blank">Click to Chat on WhatsApp</a></p>
+                            <p class="small-text">Quick response time assured</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Abuja, Nigeria</p>
+                            <p class="small-text">Service Area: All neighborhoods in Abuja</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Operating Hours</h4>
+                            <p>Monday - Saturday: 7:00 AM - 7:00 PM</p>
+                            <p class="small-text">Sunday: By appointment</p>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-secondary" onclick="openWhatsApp()" style="width: 100%; margin-top: 20px;">
+                        <i class="fab fa-whatsapp"></i> Open WhatsApp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Emmytechdigitalsolutions</h4>
+                    <p>Professional laundry and dry-cleaning service in Abuja, Nigeria. Fresh, clean, snow-white every time.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📞 <a href="tel:+2348024955953">08024955953</a></p>
+                    <p>📍 Abuja, Nigeria</p>
+                    <p>⏰ Mon-Sat: 7 AM - 7 PM</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://wa.me/2348024955953" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Emmytechdigitalsolutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
